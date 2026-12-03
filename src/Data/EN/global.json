@@ -9,7 +9,6 @@
         "figure": "Figure"
     },
     "Grid": {
-        "viewDrawing": "← Back",
         "acquireArtwork": "Buy this artwork",
         "artworkLabel": "Artwork",
         "defaultMessage": "Hello, I am interested in the artwork “{{title}}”.",
