@@ -146,7 +146,7 @@ export default function Grid(props) {
                                                         fontFamily: 'inherit',
                                                     }}
                                                 >
-                                                    {t('Grid.backToArtwork')}
+                                                    
                                                 </button>
 
                                                 <h2
