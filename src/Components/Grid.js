@@ -204,33 +204,6 @@ export default function Grid(props) {
                                                             />
                                                         </label>
                                                     </div>
-
-                                                    <div
-                                                        style={{
-                                                            marginBottom: '18px',
-                                                        }}
-                                                    >
-                                                        <label
-                                                            htmlFor="acquisition-name"
-                                                            style={{
-                                                                display: 'block',
-                                                                fontSize: '13px',
-                                                                marginBottom: '7px',
-                                                            }}
-                                                        >
-                                                            {t('Grid.name')}
-                                                        </label>
-
-                                                        <input
-                                                            id="acquisition-name"
-                                                            type="text"
-                                                            name="name"
-                                                            autoComplete="name"
-                                                            required
-                                                            style={inputStyle}
-                                                        />
-                                                    </div>
-
                                                     <div
                                                         style={{
                                                             marginBottom: '18px',
